@@ -6,7 +6,7 @@ Bei jeder Kommunikation oder Dokumentation innerhalb einer Teamarbeit sollte man
 
 Diese Frage und die ehrliche Antwort darauf hilft ungemein beim Schreiben von **Kommentaren**. Es ist vollkommen egal wie lang oder kurz ein Kommentar ist oder ob er ungewöhnlich ist oder sonstwas. Einzig und allein der Effekt ist wichtig. Und der Effekt von Kommunikation sollte Informationsübertragung sein. Und in einem Projekt sollten diese Information "den anderen" und das gesamte Projekt voran bringen. Nur das zählt! alles andere ist vertane Zeit und verschwendete Ressourcen.
 
-Die **grundlagende Form eines Kommentars** ist:
+Die **grundlagende Form eines Commit-Kommentars** ist:
 
 ```text
 #5: Data import UI and simple shapefile (http://github.com/Polymap4/polymap4-p4/issues/issue/5)
