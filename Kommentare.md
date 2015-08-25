@@ -24,7 +24,7 @@ Bei der **Erläuterung** ist es sehr wichtig in welchem **Kontext** man sich ger
   * die Zusammenhänge **größer und weitläufiger** werden
   * die Dinge **generell komplex** sind
 
-**Weit weg** und **größer und weitläufiger** bezieht sich auf den semantischen Kontext des Codes oder Konzeptes. Eine Klasse mit 100 Zeilen Code, die genau eine Azfgabe erfüllt, braucht villeicht nur eine Zeile Beschreibung, fertig. Der Code ist die Beschreibung. Wenn sich ein Konzept aber über Packages und Module und Plugins erstreckt und komplexe Dinge, wie zeitliche Abhängigkeiten enthält, dann sind 100 Zeilen vielleicht gerade genug.
+**Weit weg** und **größer und weitläufiger** bezieht sich auf den semantischen Kontext des Codes oder Konzeptes. Eine Klasse mit 100 Zeilen Code, die genau eine Aufgabe erfüllt, braucht villeicht nur eine Zeile Beschreibung, fertig. Der Code ist die Beschreibung. Wenn sich ein Konzept aber über Packages und Module und Plugins erstreckt und komplexe Dinge, wie zeitliche Abhängigkeiten enthält, dann sind 100 Zeilen vielleicht gerade genug.
 
 **_Welche Info braucht der andere an dieser Stelle, um gut arbeiten zu können?_**
 
@@ -39,3 +39,10 @@ Diese Form sollte auch beim Schreiben von Ticket-Beschreibungen verwendet werden
 Und nochmal:
 
 ## Welche Info braucht der andere an dieser Stelle, um gut arbeiten zu können?
+
+Ergänzung JRE:
+ * An Tickets sollte der IST-Zustand und der SOLL-Zustand so spezifisch wie möglich beschrieben werden, um dann auch Abnahme-Kriterien zu haben, um zu entscheiden, ob ein Ticket geschlossen werden kann, oder ob noch Nacharbeiten notwendig sind
+ * Pull-Requests sind ein gutes Mittel für Code-Reviews (auch schon für Vorab-Reviews), um zu kontrollieren, ob sich der andere auf der richtigen Fährte befindet, oder ob sich der andere gerade verrennt oder in Details verliert
+ * auf Grund der verschiedenen Repositories bei polymap kann es zu Abhängigkeiten von Commits kommen, darauf sollte entsprechend in den Commit-Messages hingewiesen, vllt sogar mit Angabe der jeweiligen Commit-ID
+ * da aktuell nicht alle Projekte kompilieren und nicht alle Projekte ausgecheckt/geöffnet sind, können Code-Änderungen (z.B. am StatusDispatcher) versehentlich bestehenden Code brechen
+ * Kleine Commits, Commits nicht so lange zurückhalten, sondern zeitnah pushen, um Merge-Konflikten vorzubeugen
