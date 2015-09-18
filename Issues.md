@@ -20,4 +20,4 @@ Wenn man eine **Aufgabe beendet**:
   - muss/kann das Sammelticket damit auch geschlossen werden?
 
 
-Im Sammelticket können wir das Task List Feature verwenden https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments. Damit gibt es im Sammelticket direkt einen Knopf zu abhaken des Tickets. Das Sammelticket selbst wiederum wird dann in Übersichten oder verweisen immer mit einem bspw. **3 of 5 completed** dargestellt. Das ist schön übersichtlich. Ein Beispiel mapzone#2.
+Im Sammelticket können wir das Task List Feature verwenden https://github.com/blog/1375%0A-task-lists-in-gfm-issues-pulls-comments. Damit gibt es im Sammelticket direkt einen Knopf zu abhaken des Tickets. Das Sammelticket selbst wiederum wird dann in Übersichten oder verweisen immer mit einem bspw. **3 of 5 completed** dargestellt. Das ist schön übersichtlich. Ein Beispiel [#2](../../issues/2).
