@@ -17,6 +17,7 @@ Die **grundlagende Form eines Commit-Kommentars** ist:
 ```
 
 Zuerst die Referenz auf das Ticket, dann eine Zeile frei (fakultativ:), dann eine nähere Erläuterung.
+Wenn der **Commit** das Ticket vollständig löst, kann vor der Ticketnummer noch **Fix** eingefügt werden. Dann wird das Ticket dazu automatisch geschlossen.
 
 Bei der **Erläuterung** ist es sehr wichtig in welchem **Kontext** man sich gerade bewegt. Wenn das Ticket alles wichtige enthält und der Commit exakt das umsetzt, dann reicht eben genau dieser Hinweis. Es muss mehr erläutert werden:
 
