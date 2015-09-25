@@ -26,4 +26,4 @@ Man kann die URL auch **direkt im Browser** eingeben. Dann bekommt man eine sehr
 
 ## Markdown
 
-Markdown ist einfach und effektiv. Im Netz gibt es viele Beschreibungen. Für uns hat Markdown den speziellen Vorteil, dass man nicht so leicht verführt wird individuelle Layout/Designs in den Texten zu verwenden, die dann später nur sein schwer zu vereinheitlichen sind. Markdown verwenden wir auch bei der Programmierung der Oberfläche und es wird auch für Features wie Bemerkungen etc. für die Nutzer verwendet.
+Markdown ist einfach und effektiv. Im Netz gibt es viele Beschreibungen. Für uns hat Markdown den speziellen Vorteil, dass man nicht so leicht verführt wird individuelle Layout/Designs in den Texten zu verwenden, die dann später nur sein schwer zu vereinheitlichen sind. Markdown verwenden wir überall, bei der Programmierung der Oberfläche, auch für Features wie Bemerkungen etc. für die Nutzer.
