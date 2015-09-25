@@ -18,7 +18,7 @@ Diese URL kann ganz normal **gemountet** werden. Die Inhalte des CMS erscheinen 
   * /blog: ...
   * /images: ...
 
-Um also einen neuen Textblock auf der Frontpage anzulegen, genügt es eine eine neue Datei unter /frontpage anzulegen. Die Sortierung des Dateinamens bestimmt die Sortierung auf der Frontpage. zum Abgucken kann man 1welcome.md verwenden. Fertig.
+Um also einen neuen Textblock auf der Frontpage anzulegen, genügt es eine eine neue Datei unter /frontpage anzulegen. Die Sortierung des Dateinamens bestimmt die Sortierung auf der Frontpage. Fertig. Zum Abgucken kann man 1welcome.md verwenden.
 
 Man kann die URL auch **direkt im Browser** eingeben. Dann bekommt man eine sehr einfache HTML Oberfläche, mit der es möglich ist den Content direkt im Browser zu verwalten und vor allem Texte zu editieren. Wenn man gerade nicht den eigenen Rechner hat, ist das eine einfache Alternative. In der HTML-Oberfläche ist auch eine kurze Erläuterung zu Markdown im Allgemeinen und speziellen Erweiterungen bei uns.
 
