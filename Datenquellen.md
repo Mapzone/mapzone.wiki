@@ -1,0 +1,2 @@
+Interessante Datenquellen, die wir im Laufe unserer Arbeit finden, werden hier aufgelistet. Diese können teil unserer Kataloges werden.
+Je Quelle wäre ein kurze Beschreibung des Inhalts, der Lizenz und der Zugriffstechnik (WMS/WFS/shp/CSV,GeoJSON...) sehr gut. Und vllt. auch ein Link, wenn es zu einem Thema mehrere Quellen gibt, zur jeweils anderen Quelle.
