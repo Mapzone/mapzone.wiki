@@ -9,6 +9,14 @@
 
   - [[Datenquellen]]
 
+# (UI-)Features der Konkurrenz
+
+  - [[CartoDB]]
+  - [[uDIG]]
+  - [[Mapbox]]
+  - [[uDIG]]
+  - [[umap]]
+
 # Website
 
   - [[CMS]]
