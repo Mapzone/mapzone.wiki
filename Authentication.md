@@ -18,7 +18,7 @@
    * sudo krb5_newrealm
    * realm: EXAMPLE.COM
    * sudo kadmin.local
-   * addprinc mapzone/admin (Passwort vergeben und aufschreiben/merken)
+   * addprinc mapzone/admin (Passwort vergeben und aufschreiben/merken, bei mir, Joerg, aktuell WZP4sUnb)
    * addprinc <weiterer Username, z.B. der entsprechende Windows-Username> (Passwort = Windowspasswort)
    * quit
    * sudo nano /etc/krb5kdc/kadm5.acl und mapzone/admin@EXAMPLE.COM * ergänzen (oder den Eintrag mit admin so lassen) <-- das ist die Vergabe der Admin-Rechte
@@ -48,3 +48,52 @@ domain_realm kann glaube ich weggelassen werden, dass ist nur nötig, wenn man k
 
 
 ## Client einrichten
+### Ubuntu (= Host)
+ * sudo apt-get install krb5-user libpam-krb5 libpam-ccreds auth-client-config
+ * danach sudo dpkg-reconfigure krb5-config ausführen oder direkt die /etc/krb5.conf editieren, sollte dann so aussehen, also ähnlich wie auf dem Server
+
+[libdefaults]
+        default_realm = EXAMPLE.COM
+
+[realms]
+        EXAMPLE.COM = {
+                kdc = 192.168.56.101
+                admin_server = 192.168.56.101
+        }
+```
+
+ * mit kinit mapzone/admin@EXAMPLE.COM sollte hier nun auch die Token-Vergabe klappen
+
+### Windows7 (z.B. extra VirtualBox)
+ * analog zu http://computing.help.inf.ed.ac.uk/kerberos-windows
+ * da ich ein 32bit Windows7 in der VirtualBox laufen habe, habe ich, wie in der Anleitung vorgeschlagen die MIT Variante installiert: http://computing.help.inf.ed.ac.uk/kerberos-mit-windows
+ * nach der Installation befindet sich eine krb5.ini in C:\Windows, die sieht so aus, wie die krb5.conf unter Linux
+
+```
+[libdefaults]
+        default_realm = EXAMPLE.COM
+
+[realms]
+        EXAMPLE.COM = {
+                kdc = 192.168.56.101
+                admin_server = 192.168.56.101
+        }
+
+[domain_realm]
+        192.168.56.101 = EXAMPLE.COM
+```
+
+ * mit dem Network Identity Manager kann man dann ebenfalls testen, ob die Token-Vergabe klappt, in dem man Credential -> New Credentials -> Obtain new credentials... auswählt, z.B. mapzone/admin als Namen eingibt (EXAMPLE.COM sollte schon als realm gesetzt sein)
+
+## Browser
+### Firefox
+ * about:config (und Sicherheitsabfrage bestätigen)
+ * folgende Werte setzen: (hier habe ich die IP festvergeben, man könnte auch stattdessen DNS-Namen / DNS-Patterns angeben, die zu den Einträgen in der domain_realm Sektion der krb5.conf / krb5.ini passen
+   * network.negotiate-auth.delegation-uris: 192.168.2.101
+   * network.negotiate-auth.trusted-uris: 192.168.2.101
+### Chrome
+ * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#chrome
+### Internet Explorer
+ * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#ie
+### Safari
+ * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#safari
