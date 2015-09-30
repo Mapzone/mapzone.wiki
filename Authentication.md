@@ -131,3 +131,4 @@ Der Windows Client muss in einer Domäne sein
  * http://www.tecchannel.de/server/linux/2040285/smb_protokoll_unter_linux_samba_4_als_active_directory_domain_controller/
  * https://help.ubuntu.com/community/Samba/Kerberos
  * https://wiki.samba.org/index.php/Samba_%26_Active_Directory
+ * https://help.ubuntu.com/community/ActiveDirectoryWinbindHowto
