@@ -101,6 +101,10 @@ domain_realm kann glaube ich weggelassen werden, dass ist nur nötig, wenn man k
 ### Safari
  * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#safari
 
+### Hinweis
+ * Unter Ubuntu wird trotz Konfiguration das Negotiate ignoriert (oder Firefox ist doch falsch konfiguriert), unter Windows7 in der VirtualBox mit Internet Explorer kommt die Abfrage nach Benutzername/Passwort (sollte eigentlich nicht, wahrscheinlich stimmt der Eintrag in der KDC nicht) und danach wird eine neue Request an den Server gesendet
+ * Zugriff auf den Server, der auf dem Host läuft, funktioniert unter Windows in der VirtualBox via der Adresse 10.0.2.2:8080/dashboard (dazu muss NAT und Host-Only aktiv sein)
+
 ## SPNEGO Token format
  * https://msdn.microsoft.com/en-us/library/ms995330#http-sso-2_topic1
 
