@@ -97,3 +97,16 @@ domain_realm kann glaube ich weggelassen werden, dass ist nur nötig, wenn man k
  * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#ie
 ### Safari
  * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#safari
+
+## SPNEGO Token format
+ * https://msdn.microsoft.com/en-us/library/ms995330#http-sso-2_topic1
+
+## SPNEGO im Servlet
+ * filter servlet Konfiguration in plugin.xml
+ * links
+   * http://sourceforge.net/p/spnego/discussion/1003769/thread/59a047e4/
+   * http://spnego.sourceforge.net/client_keytab.html
+   * http://michael-behrendt.net/blog/2011/01/kerberos-keytab-uberprufen-mit-java-boardmitteln/
+
+ 
+
