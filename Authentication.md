@@ -122,3 +122,11 @@ domain_realm kann glaube ich weggelassen werden, dass ist nur nötig, wenn man k
 Diese unterstützt in der derzeitigen Konfiguration keine Anmeldung über ein nicht-
 Microsoft-KDC (z.B. MIT oder Heimdal). Deshalb muss das Kerberos-TGT sowie das 
 AFS-Ticket über Zusatzsoftware beschafft werden.
+
+
+Der Windows Client muss in einer Domäne sein 
+ * siehe [Was ist der Unterschied zwischen einer Domäne, einer Arbeitsgruppe und einer Heimnetzgruppe?](http://windows.microsoft.com/de-de/windows7/what-is-the-difference-between-a-domain-a-workgroup-and-a-homegroup)
+ * dazu muss Samba auf dem Ubuntu Server installiert sein (ist schon) und dieses konfiguriert werden, dass die Workgroup in der /etc/samba/smb.conf der Workgroup in Windows gleicht: also in unserem Fall: EXAMPLE.COM
+ * unter Windows muss man auf Computer (= Arbeitsplatz) -> Eigenschaft -> Computername (Tab) -> Ändern: und dann auf Domäne umschalten und dort EXAMPLE.COM eingeben
+ * http://www.tecchannel.de/server/linux/2040285/smb_protokoll_unter_linux_samba_4_als_active_directory_domain_controller/
+ * https://help.ubuntu.com/community/Samba/Kerberos
