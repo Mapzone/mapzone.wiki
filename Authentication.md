@@ -52,6 +52,7 @@ domain_realm kann glaube ich weggelassen werden, dass ist nur nötig, wenn man k
  * sudo apt-get install krb5-user libpam-krb5 libpam-ccreds auth-client-config
  * danach sudo dpkg-reconfigure krb5-config ausführen oder direkt die /etc/krb5.conf editieren, sollte dann so aussehen, also ähnlich wie auf dem Server
 
+```
 [libdefaults]
         default_realm = EXAMPLE.COM
 
@@ -93,8 +94,10 @@ domain_realm kann glaube ich weggelassen werden, dass ist nur nötig, wenn man k
    * network.negotiate-auth.trusted-uris: 192.168.2.101
 ### Chrome
  * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#chrome
+
 ### Internet Explorer
  * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#ie
+
 ### Safari
  * https://ping.force.com/Support/PingFederate/Integrations/How-to-configure-supported-browsers-for-Kerberos-NTLM#safari
 
