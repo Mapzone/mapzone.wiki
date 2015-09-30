@@ -116,4 +116,9 @@ domain_realm kann glaube ich weggelassen werden, dass ist nur nötig, wenn man k
    * http://michael-behrendt.net/blog/2011/01/kerberos-keytab-uberprufen-mit-java-boardmitteln/
 
  
-
+ * http://www.leischner.inf.fh-bonn-rhein-sieg.de/aa/thesis/ba06kerberos-stojceski.pdf
+   * Seite 37: Vergleich von MIT und Heimdal Keberos: Heimdal unterstützt OpenLDAP als Backend (Stand 2006)
+   * Seite 48: Die derzeitige SAMBA-Konfiguration soll beibehalten werden. 
+Diese unterstützt in der derzeitigen Konfiguration keine Anmeldung über ein nicht-
+Microsoft-KDC (z.B. MIT oder Heimdal). Deshalb muss das Kerberos-TGT sowie das 
+AFS-Ticket über Zusatzsoftware beschafft werden.
