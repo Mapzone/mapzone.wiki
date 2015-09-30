@@ -130,3 +130,4 @@ Der Windows Client muss in einer Domäne sein
  * unter Windows muss man auf Computer (= Arbeitsplatz) -> Eigenschaft -> Computername (Tab) -> Ändern: und dann auf Domäne umschalten und dort EXAMPLE.COM eingeben
  * http://www.tecchannel.de/server/linux/2040285/smb_protokoll_unter_linux_samba_4_als_active_directory_domain_controller/
  * https://help.ubuntu.com/community/Samba/Kerberos
+ * https://wiki.samba.org/index.php/Samba_%26_Active_Directory
