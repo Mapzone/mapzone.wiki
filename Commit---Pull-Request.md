@@ -7,4 +7,4 @@
 Generell: **keine** Unterstriche im Namen
 
   * master: production
-  * develop-<feature-name>: development of feature or buf fix
+  * develop-\<feature-name\>: development of feature or buf fix
