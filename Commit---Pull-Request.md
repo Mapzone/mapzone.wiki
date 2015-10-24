@@ -2,6 +2,10 @@
 
   * siehe [[Kommentare]]
 
+## Commit Kommentare
+
+Mylyn: Commit Comment Template: #${task.key}: ${task.description} (${task.url})
+
 ## Branch names
 
 Generell: **keine** Unterstriche im Namen
