@@ -8,3 +8,4 @@
   - GitHub [[Commit / Pull Request]]
   - [[Code Style]]
   - [[Authentication]]
+  - [[Automated Build]]
