@@ -118,7 +118,18 @@ So extracting all existing tags from the features might be to expensive. Thus it
 ### Projects
  * https://taginfo.openstreetmap.org/projects/nominatim#tags
 
+## GeoNames
+ * Access: http://www.geonames.org/export/
+  * Web Service: http://www.geonames.org/export/ws-overview.html
+  * Download: http://download.geonames.org/export/dump/
+  * Java Client 2 Web Service: http://www.geonames.org/source-code/
+   * http://www.geonames.org/source-code/javadoc/
+ * Other Tools:
+  * http://sourceforge.net/p/topomapcreator/wiki/GeonamesToShapeTool/
+  * https://pypi.python.org/pypi/geonames/
+
 ## LinkedGeoData Data Set
+ * http://linkedgeodata.org/Datasets
 
 ## Static tag / value categorization
  * https://wiki.openstreetmap.org/wiki/Map_Features
@@ -151,3 +162,33 @@ So extracting all existing tags from the features might be to expensive. Thus it
 |BasicOSMParser|GPLv3|Java|A XML data parser to manipulate OSM objects in Java, also able to do CSV exports|-|https://github.com/PanierAvide/BasicOSMParser|
 
 Currently I would prefer osm4j, the order in the table is done by current preference (and regarding license).
+
+# Workflow
+
+## Selection
+
+### Use currently zoomed map
+ * get current bounding box
+ * stop, when bounding box is too large (how to determine this?) and would lead to a long running request and ask the user to choose a smaller bounding box
+
+### Explicitly select geopolitical entity
+ * select geopolitical entity either in context of bounding box or without bounding box, i.e. countries, federal states, districts etc.
+ * these entities can be fetched e.g. from GeoNames for the current bounding box or world wide
+ * entities must be shown as depending comboboxes (e.g. state -> federal states -> cities -> districts -> ...)
+
+### Explicitly select bounding box on map
+ * same as 'Use currently zoomed map' but just with selection tool on map
+
+# Loading strategies
+ * when bounding box is large resp. the selection matches an entity for which a static OSM export is available, then download this (packed) OSM export and work with that locally (instead of using remote API query calls) (even when the selection is smaller, it could be sensible to download the next matching OSM export and do the reduction on it)
+ * loading strategy can also be applied to loading existing metadata
+
+## Metadata 
+ * provide form to select/unselect tags (preview in map required?)
+### Static variant
+ * Load possible keys and values from TagInfo and pre-fill combo boxes in search form (maybe with additional combo boxes for semantic groups as statically provided by Map_Features wiki page)
+### Dynamic variant
+ * retrieve all tags and values of all features in context of current bounding box / entity (this could be an expensive query when the bounding box is big and the data isn't yet available 
+    
+## Import
+ * import all features having at least one of the selected tags
