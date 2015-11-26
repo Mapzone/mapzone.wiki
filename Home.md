@@ -9,3 +9,5 @@
   - [[Code Style]]
   - [[Authentication]]
   - [[Automated Build]]
+  - Importer
+   - [[OpenStreetMap Importer]]
