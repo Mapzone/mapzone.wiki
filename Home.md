@@ -8,7 +8,7 @@
   - GitHub [[Commit / Pull Request]]
   - [[Code Style]]
   - [[Authentication]]
-  - [[Nexus/Jenkins]]
+  - [[Buildumgebung]]
     - Server-Installation: [[Automated Build]]
   - Importer
     - [[OpenStreetMap Importer]]
