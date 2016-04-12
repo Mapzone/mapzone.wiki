@@ -1,4 +1,4 @@
-Diese Seite beschreibt die Installation einer Buildumgebung zum Test in einer lokalen Virtual Machine. Die Ergebnisse hieraus haben wir auf unserem Server **build.mapzone.io** installiert -> [Buildumgebung].
+Diese Seite beschreibt die Installation einer Buildumgebung zum Test in einer lokalen Virtual Machine. Die Ergebnisse hieraus haben wir auf unserem Server **build.mapzone.io** installiert -> [[Buildumgebung]].
 
 # VirtualBox
 ## Netzwerk
