@@ -1,4 +1,4 @@
-Wir verwenden Jenkins und Nexus zum Bauen.
+Wir verwenden Jenkins zum Bauen und Nexus zum Verwalten der Artefakte.
 
 # Jenkins
 
@@ -25,12 +25,33 @@ Diese enthalten ein Groovy-File aus dem alle anderen Jobs erzeugt werden.
 Dabei werden die Job-Configs einfach überschrieben. 
 Das ganze erledigt die [Job DSL](https://jenkinsci.github.io/job-dsl-plugin/#path/mavenJob).
 
-
+Die Jobs erzeugen die Artefakte und deployen diese in den Nexus.
 
 # Nexus
+Die Basis-URL von Nexus ist: http://build.mapzone.io/nexus/.
+Nexus ist ebenfalls im Home vom User Jenkins auf **mapzone.io** installiert.
 
-Die Basis-URL von Nexus ist: http://build.mapzone.io/nexus/
+Im Nexus gibt es 4 separate Repositories in die unsere Artefakte deployed werden. 
+Für Polymap ohne Passwort zugänglich:
+  - http://build.mapzone.io/nexus/content/repositories/polymap4-releases/
+  - http://build.mapzone.io/nexus/content/repositories/polymap4-snapshots/
 
-Unsere getjars.build.xml Scripts können (fast?) alle unseren eigenen Nexus verwenden. Alternativ ist meist auch eine Liste mit externen Maven-Repos konfiguriert. Damit **Eclipse** unseren Nexus benutzt, muss unter *Preferences->Ant->Runtime-Properties* folgendes eingetragen werden:
+Für Mapzone nur mit Passwort zugänglich:
+  - http://build.mapzone.io/nexus/content/repositories/mapzone-releases/
+  - http://build.mapzone.io/nexus/content/repositories/mapzone-snapshots/
 
+Um darauf Zuzugreifen ist der Nutzer **mapzone: 123ZoneMap** notwendig.
+
+Diese Repositories sind jeweils wieder in 2 Gruppen zusammengefasst.
+  - ohne Passwort: http://build.mapzone.io/nexus/content/groups/public/
+  - mit Passwort: http://build.mapzone.io/nexus/content/groups/mapzone/
+Das Erstere enthält alles von polymap und **ALLE** externen Repositories.
+Das Zweitere enthält das Erstere und zusätzlich die beiden obigen mapzone Repositories.
+
+Admin auf dem Nexus ist: admin: mapZone4327
+
+## getjars
+Unsere **getjars.build.xml** Scripts können alle unseren eigenen Nexus verwenden. 
+Alternativ ist meist auch eine Liste mit externen Maven-Repos konfiguriert. 
+Damit **Eclipse** unseren Nexus benutzt, muss unter *Preferences->Ant->Runtime-Properties* folgendes eingetragen werden:
   - nexusURL = http://build.mapzone.io/nexus/content/groups/public/
