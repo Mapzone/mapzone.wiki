@@ -3,7 +3,8 @@ Wir verwenden Jenkins zum Bauen und Nexus zum Verwalten der Artefakte.
 # Jenkins
 
 Die Basis-URL ist http://build.mapzone.io/jenkins/.
-Die Anmeldung erfolgt automatisch mit dem aktuellen github account. Zugriff auf jenkins haben nur Personen, die auch Zugriff auf das Mapzone Repository in github haben.
+Die Anmeldung erfolgt automatisch mit dem aktuellen github account. Zugriff auf jenkins haben nur Personen, die auch Zugriff auf das Mapzone Repository in github haben. 
+Damit das funktionier ist bei github unser Jenkins für [oAuth](https://github.com/organizations/Mapzone/settings/applications) konfiguriert.
 
 Jenkins ist installiert mit dem Nutzer **jenkins** auf dem Server **mapzone.io**.
 Dort in **/home/jenkins/jenkins** befinden sich die Startskripte. 
