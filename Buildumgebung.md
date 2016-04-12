@@ -9,9 +9,23 @@ Jenkins ist installiert mit dem Nutzer **jenkins** auf dem Server **mapzone.io**
 Dort in **/home/jenkins/jenkins** befinden sich die Startskripte. 
 In **/home/jenkins/.jenkins** befindet sich das Jenkins Workdirectory.
 
+## github
+
 Damit Jenkins auf github zugreifen kann, existiert im github ein separater Nutzer **mapzoneBuild**. 
 Dieser ist den Projekten **Polymap4** und **Mapzone** zugewiesen und hat Developerrechte.
 Die Anmeldung geschieht mittels RSA private Key aus **.ssh/mapzoneBuild_rsa**.
+
+Umgekehrt ist es so, dass der Jenkins als **webhook** im github eingerichtet ist, bspw. bei [mapzone](https://github.com/organizations/Mapzone/settings/hooks).
+Bei jedem Push wird ein Signal an den Jenkins gesendet und er beginnt mit dem Ausführen der zugehörigen Jobs.
+
+## Jobs
+Im Jenkins gibt es für jedes Plugin einen separaten Buildjob. Die Plugins selbst werden mit Maven und [Tycho](https://eclipse.org/tycho/) gebaut und enthalten ein **pom.xml**.
+Um die Konfiguration zu vereinfachen gibt es 2 Seed Projekte [polymap](http://build.mapzone.io/jenkins/job/org.polymap.seed/) und [mapzone](http://build.mapzone.io/jenkins/job/io.mapzone.seed/). 
+Diese enthalten ein Groovy-File aus dem alle anderen Jobs erzeugt werden. 
+Dabei werden die Job-Configs einfach überschrieben. 
+Das ganze erledigt die [Job DSL](https://jenkinsci.github.io/job-dsl-plugin/#path/mavenJob).
+
+
 
 # Nexus
 
