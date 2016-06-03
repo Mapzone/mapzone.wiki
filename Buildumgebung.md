@@ -1,4 +1,4 @@
-Wir verwenden Jenkins zum Bauen und Nexus zum Verwalten der Artefakte.
+Wir verwenden Jenkins zum Bauen und Nexus zum Verwalten der Artefakte...
 
 # Jenkins
 
