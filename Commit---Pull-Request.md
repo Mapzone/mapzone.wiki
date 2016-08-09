@@ -11,4 +11,8 @@ Mylyn: Commit Comment Template: #${task.key}: ${task.description} (${task.url})
 Generell: **keine** Unterstriche im Namen
 
   * master: production
-  * develop-\<feature-name\>: development of feature or buf fix
+  * develop-\<feature-name\>: development of feature or bug fix
+
+
+***
+MyLyn erzeugt bei aktivierten Tasks branches mit Namen bspw. **task_63-GeoServer_WMS_multi-layer** Das finde ich sehr übersichtlich, enthält aber _. Wollen wir diese Notation verwenden?
