@@ -12,7 +12,7 @@ Generell: **keine** Unterstriche im Namen
 
   * master: production
   * develop-\<feature-name\>: development of feature or bug fix **ohne** ticket
-  * task-\<nummer\>-\<feature-name\>: development of feature or bug fix **mit** ticket
+  * task-\<nummer\>-\<Beschreibung\>: development of feature or bug fix **mit** ticket
 
 
 ***
