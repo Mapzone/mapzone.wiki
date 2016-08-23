@@ -11,7 +11,8 @@ Mylyn: Commit Comment Template: #${task.key}: ${task.description} (${task.url})
 Generell: **keine** Unterstriche im Namen
 
   * master: production
-  * develop-\<feature-name\>: development of feature or bug fix
+  * develop-\<feature-name\>: development of feature or bug fix **ohne** ticket
+  * task-\<nummer\>-\<feature-name\>: development of feature or bug fix **mit** ticket
 
 
 ***
